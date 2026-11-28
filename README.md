@@ -22,21 +22,23 @@ The repository is organized into the following main folders:
 ## 🛠️ Tools & Requirements
 
 ### Software Required:
-To run these labs, you will need to install the following tools (it is recommended to install them in this order):
+To run these labs successfully, you **must** install the following tools. Please use the specific versions provided in the video linked below to ensure compatibility:
 1.  **WinPcap** (for packet capture support).
 2.  **Wireshark** (for analyzing captured packets).
 3.  **Oracle VM VirtualBox** (eNSP uses it to run virtual devices like routers).
 4.  **Huawei eNSP** (The main simulator).
 
 ### ⚠️ Important Note for Windows 11 Users:
-**Newer versions of Windows 11 have strict Core Isolation / Memory Integrity security features.** These features often prevent VirtualBox and eNSP from starting or capturing packets correctly. 
+Newer versions of Windows 11 have strict Core Isolation / Memory Integrity security features. These features often prevent VirtualBox and eNSP from starting or capturing packets correctly.
 
-*   **Recommendation:** If you face issues running the labs, it is highly recommended to use **Windows 10** or an **older version of Windows 11** where these security restrictions are less aggressive. 
-*   Alternatively, you may need to disable "Core Isolation" and "Memory Integrity" in Windows Security settings (though this is at your own risk).
+*   **Recommendation:** If you face issues running the labs, it is highly recommended to use **Windows 10** or an **older version of Windows 11** where these security restrictions are less aggressive.
+*   **If you are on Windows 11:** You need to disable "Core Isolation" and "Memory Integrity" from Windows Security settings to allow VirtualBox and eNSP to work properly.
 
-### Download Link:
-If you don't have eNSP installed, you can download the full setup (including WinPcap, Wireshark, and VirtualBox) from the official Huawei support site or trusted repositories:
-👉 **[Download Huawei eNSP Here](https://support.huawei.com/enterprise/en/doc/EDOC1100174660)** *(Replace this link with your preferred download source if needed)*
+### 📥 Download & Installation:
+Since Huawei has officially discontinued support for eNSP, finding the correct compatible versions can be tricky. 
+To download the required software and learn how to install and configure them step-by-step, please watch this tutorial video:
+👉 **[Watch the Installation Guide on YouTube](https://youtu.be/32aGKBDEWMg?si=ZL8nVzbV4rFAAZ1O)**
+*(All installation files and the exact versions used are available in the video description).*
 
 ---
 
