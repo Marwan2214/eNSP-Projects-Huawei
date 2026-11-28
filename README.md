@@ -17,7 +17,6 @@ The repository is organized into the following main folders:
 3.  *(Coming Soon)* **`HCIP-Datacom LABs`:** Advanced labs for the HCIP track.
 4.  *(Coming Soon)* **`Personal Projects`:** Self-initiated networking projects and scenarios.
 
----
 
 ## 🛠️ Tools & Requirements
 
@@ -40,7 +39,6 @@ To download the required software and learn how to install and configure them st
 👉 **[Watch the Installation Guide on YouTube](https://youtu.be/32aGKBDEWMg?si=ZL8nVzbV4rFAAZ1O)**
 *(All installation files and the exact versions used are available in the video description).*
 
----
 
 ## 🚀 How to Use / Run the Labs
 1.  Navigate to the specific lab folder (e.g., `HCIA-Datacom LABs -> OSPF`).
