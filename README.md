@@ -31,10 +31,9 @@ To run these labs successfully, you **must** install the following tools. Please
 Newer versions of Windows 11 have strict Core Isolation / Memory Integrity security features. These features often prevent VirtualBox and eNSP from starting or capturing packets correctly.
 
 *   **Recommendation:** If you face issues running the labs, it is highly recommended to use **Windows 10** or an **older version of Windows 11** where these security restrictions are less aggressive.
-*   **If you are on Windows 11:** You need to disable "Core Isolation" and "Memory Integrity" from Windows Security settings to allow VirtualBox and eNSP to work properly.
+*   **If you are on Windows 11:** You need to disable "Core Isolation" and "Memory Integrity" from Windows Security settings to allow VirtualBox and eNSP to work properly. Sometimes it works, but not always; otherwise, the first solution is better.
 
-### 📥 Download & Installation:
-Since Huawei has officially discontinued support for eNSP, finding the correct compatible versions can be tricky. 
+### 📥 Download & Installation: 
 To download the required software and learn how to install and configure them step-by-step, please watch this tutorial video:
 👉 **[Watch the Installation Guide on YouTube](https://youtu.be/32aGKBDEWMg?si=ZL8nVzbV4rFAAZ1O)**
 *(All installation files and the exact versions used are available in the video description).*
