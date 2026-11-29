@@ -12,7 +12,7 @@ This repository is a comprehensive collection of my practical network labs, topo
 ## 📂 Repository Structure
 The repository is organized into the following main folders:
 
-# 1. DEPI Graduation Project (Net-Fusion Team)
+#### 1. DEPI Graduation Project (Net-Fusion Team)
 This folder contains the final capstone project for the **Digital Egypt Pioneers Initiative (DEPI) - Huawei Network Administrator Track**. 
 **Project Overview:**
 The project focuses on designing and simulating a fully functional, secure, and scalable enterprise network infrastructure connecting two offices (Office 1 & Office 2) using **Huawei eNSP**. It demonstrates the practical implementation of advanced networking concepts including OSPF (Multi-Area), VRRP for high availability, VLANs for logical segmentation, AAA & ACLs for security, WLAN deployment, and STP/Eth-Trunk for redundancy.
