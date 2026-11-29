@@ -12,12 +12,10 @@ This repository is a comprehensive collection of my practical network labs, topo
 ## 📂 Repository Structure
 The repository is organized into the following main folders:
 
-### 1. DEPI Graduation Project (Net-Fusion Team)
+# 1. DEPI Graduation Project (Net-Fusion Team)
 This folder contains the final capstone project for the **Digital Egypt Pioneers Initiative (DEPI) - Huawei Network Administrator Track**. 
-
 **Project Overview:**
 The project focuses on designing and simulating a fully functional, secure, and scalable enterprise network infrastructure connecting two offices (Office 1 & Office 2) using **Huawei eNSP**. It demonstrates the practical implementation of advanced networking concepts including OSPF (Multi-Area), VRRP for high availability, VLANs for logical segmentation, AAA & ACLs for security, WLAN deployment, and STP/Eth-Trunk for redundancy.
-
 **📂 What's inside this folder?**
 To provide a complete picture of the project's lifecycle, this folder includes:
 *   **Project Documentation (PDF):** A detailed step-by-step guide covering the entire configuration process.
@@ -26,6 +24,7 @@ To provide a complete picture of the project's lifecycle, this folder includes:
 *   **Source Code of the Devices:** Configuration files for all routers and switches.
 *   **eNSP Simulation File (.rar):** The final working topology file ready to be run.
 *   **Project Evolution (Images):** A collection of topology screenshots showing the project's development stages from the initial draft (Version 1.1) to the final complex design (Version 4.2).
+
   
 2.  **`HCIA-Datacom LABs`:** Practical lab exercises for the HCIA-Datacom curriculum. Each folder contains a `.rar` file with the eNSP topology and configurations for topics like OSPF, NAT, VLANs, STP, ACL, DHCP, etc.
 3.  *(Coming Soon)* **`HCIP-Datacom LABs`:** Advanced labs for the HCIP track.
